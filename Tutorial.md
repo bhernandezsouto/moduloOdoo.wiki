@@ -1,4 +1,4 @@
-# Preparacion:
+## ### # Preparacion:
 # Abriremos la maquina virtual con Odoo.
 # Con el programa PuTTY (en caso de no tenerlo dejo el link de descarga http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html, recomendable descargar el .exe) estableceremos la conexion con 192.168.0.25 y se nos abrira la consola
 # Inicien con usuario root y su contraseña 
